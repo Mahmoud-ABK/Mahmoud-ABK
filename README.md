@@ -34,7 +34,7 @@ I'm currently keen on exploring parallel computing, numerical methods and the ar
 | | |
 |---|---|
 | Languages | Python, C/C++, SQL, Java, TypeScript, Bash |
-| ML & Inference | PyTorch, scikit-learn, CUDA, vLLM, llama.cpp |
+| ML & Inference | PyTorch, scikit-learn, vLLM, llama.cpp |
 | Backend & Data | FastAPI, PostgreSQL, Redis, Celery, Kafka, Airflow |
 | Infrastructure | Linux, Docker, Ansible, GitHub Actions, Nginx |
 
